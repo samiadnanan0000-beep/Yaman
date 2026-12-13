@@ -1,0 +1,20 @@
+{
+  "app": "BustanAlTaalum",
+  "offlineMode": true,
+  "rawFolder": "app/src/main/res/raw/",
+  "supportedFormats": [".ogg", ".mp3", ".wav"],
+  "namingConvention": {
+    "lettersWithHarakat": "ltr_<letterId>_<fatha|damma|kasra|sukoon>_<normal|slow>",
+    "numbers": "num_<0..20>_<normal|slow>",
+    "worldWords": "w_<wordId>_<normal|slow>",
+    "syllables": "syl_<id>_<normal|slow>",
+    "readingWords": "rw_<id>_<normal|slow>",
+    "stories": "story<1..4>_s<1..4>_<normal|slow>",
+    "furfurCues": ["furfur_welcome_normal", "furfur_great_normal", "furfur_try_again_normal"]
+  },
+  "fallbackOrder": [
+    "1. Bundled res/raw human voice recording (normal or slow)",
+    "2. Android TextToSpeech (Locale 'ar') with device readiness check",
+    "3. Built-in SoundEffectEngine PCM chimes (no network required)"
+  ]
+}
