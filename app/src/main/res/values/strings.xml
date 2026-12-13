@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">بستان التعلم</string>
+    <string name="cd_furfur_avatar">فرفور الهدهد رفيق التعلم</string>
+    <string name="cd_hero_garden">حديقة بستان التعلم</string>
+    <string name="cd_back_button">العودة</string>
+    <string name="cd_speak_normal">نطق عادي</string>
+    <string name="cd_speak_slow">نطق بطيء واضح</string>
+    <string name="cd_stars_count">عدد النجوم المكتسبة</string>
+    <string name="cd_parents_portal">بوابة الوالدين</string>
+    <string name="cd_furfur_room">غرفة فرفور والملصقات</string>
+    <string name="cd_clear_canvas">مسح اللوحة</string>
+    <string name="cd_demo_trace">عرض طريقة الكتابة</string>
+    <string name="parent_portal_title">بوابة الوالدين</string>
+    <string name="offline_ready_badge">يعمل بالكامل بدون إنترنت</string>
+</resources>

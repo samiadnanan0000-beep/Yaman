@@ -1,0 +1,6 @@
+{
+  "name": "بستان التعلم",
+  "description": "تطبيق عربي تفاعلي لتعليم الأطفال النطق والحروف والقراءة والأرقام والحساب والقصص وألعاب الذكاء بدون إنترنت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
