@@ -83,6 +83,8 @@ class BustanDatabaseAndBackupTest {
     @Test
     fun cuj_home_to_letters_and_tracing_canvas() {
         composeTestRule.waitForIdle()
+        composeTestRule.onNodeWithTag("home_grid")
+            .performScrollToNode(hasTestTag("nav_letters_card"))
         composeTestRule.onNodeWithTag("nav_letters_card").assertIsDisplayed().performClick()
         composeTestRule.waitForIdle()
         composeTestRule.onNodeWithTag("letter_card_alif").assertIsDisplayed().performClick()
